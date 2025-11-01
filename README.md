@@ -1,104 +1,80 @@
-# 🎮 Mini Jogos em Python com Pygame
+# 🕹️ Jogos em Python com Pygame 🐍
 
-Este repositório contém dois jogos simples desenvolvidos em **Python 3.12** utilizando a biblioteca **Pygame**:
+Este repositório contém dois jogos desenvolvidos em **Python** utilizando a biblioteca **Pygame**.  
+Os jogos foram criados com o objetivo de praticar programação e explorar os recursos da Pygame, incluindo animações, colisões e interações com o jogador.
 
-* 🏓 **Pong** — o clássico jogo de rebater a bola entre duas raquetes.
-* 🎯 **Acerte o Alvo** — um jogo de reflexos e precisão com sistema de pontuação.
-
----
-
-## 🧩 Estrutura do Projeto
-
-```
-📁 projeto-jogos-pygame/
-├── pong.py
-├── acerte-alvo.py
-└── README.md
-```
+🔗 **Repositório:** [https://github.com/jerfzz/Jogos-Python](https://github.com/jerfzz/Jogos-Python)
 
 ---
 
-## 🚀 Requisitos
+## 🎯 1. Acerte o Alvo
 
-Antes de rodar os jogos, certifique-se de ter o **Python 3.12** e o **Pygame** instalados.
+Um jogo simples e divertido onde o objetivo é **clicar nos alvos** que aparecem na tela para somar pontos. Cuidado, pois ao **clicar fora dos alvos** perde pontos!
 
-### Instalação do Pygame:
+Testa sua agilidade e precisão com o mouse!
 
-```bash
-pip install pygame
-```
+### 🖼️ Imagem do jogo
+> <img width="996" height="779" alt="image" src="https://github.com/user-attachments/assets/1b367063-ffe9-4e29-916d-b868f6f0baf2" />
 
----
+### ▶️ Como executar
 
-## 🏓 Pong
+1. Certifique-se de ter o **Python 3** instalado.
+2. Instale a biblioteca **Pygame** (caso ainda não tenha):
+   ```bash
+   pip install pygame
 
-Um jogo clássico onde dois jogadores controlam raquetes para rebater a bola e marcar pontos.
 
-### 🎮 Controles:
+3. Execute o jogo:
 
-* **Jogador 1:**
+   ```bash
+   python acerte-alvo.py
+   ```
 
-  * `W` → Mover para cima
-  * `S` → Mover para baixo
+## 🏓 2. Pong
 
-* **Jogador 2:**
+Uma recriação do clássico jogo **Pong**, onde dois jogadores controlam raquetes e tentam impedir que a bola passe.
+Jogue contra um amigo e veja quem consegue marcar mais pontos!
 
-  * `↑` (seta para cima) → Mover para cima
-  * `↓` (seta para baixo) → Mover para baixo
+### 🖼️ Imagem do jogo
 
-### 🧠 Objetivo:
+<img width="997" height="788" alt="image" src="https://github.com/user-attachments/assets/a79eb1a2-0426-49b3-a67c-58c3cea5dd7e" />
 
-Evite que a bola ultrapasse sua raquete. Cada vez que o oponente erra, você marca pontos.
 
-### 🖼️ Prévia do jogo:
+### ▶️ Como executar
 
-> *(Insira aqui uma imagem do Pong rodando)*
-> ![Screenshot Pong](imagens/pong.png)
+1. Certifique-se de ter o **Python 3** instalado.
+2. Instale a biblioteca **Pygame** (caso ainda não tenha):
 
-### ▶️ Como rodar:
+   ```bash
+   pip install pygame
+   ```
+3. Execute o jogo:
 
-```bash
-python pong.py
-```
-
----
-
-## 🎯 Acerte o Alvo
-
-Um jogo simples de clique onde o objetivo é **acertar o alvo vermelho** na tela.
-A cada acerto você ganha pontos; a cada erro, perde pontos.
-
-### 🧠 Objetivo:
-
-Clique o mais rápido e precisamente possível no quadrado vermelho para acumular pontos.
-
-### 🔊 Sons:
-
-* `acerto.wav` → Tocado ao acertar o alvo
-* `erro.wav` → Tocado ao errar o clique
-
-Certifique-se de que os arquivos de som estejam na mesma pasta do código.
-
-### 🖼️ Prévia do jogo:
-
-> *(Insira aqui uma imagem do Acerte o Alvo rodando)*
-> ![Screenshot Acerte o Alvo](imagens/acerte-alvo.png)
-
-### ▶️ Como rodar:
-
-```bash
-python acerte-alvo.py
-```
+   ```bash
+   python pong.py
+   ```
 
 ---
 
-## 💡 Tecnologias Utilizadas
+## ⚙️ Requisitos
 
-* **Python 3.12**
-* **Pygame**
+* **Python 3.8+**
+* **Pygame** (instalável via `pip`)
 
 ---
 
-## 👨‍💻 Autor
+## 💡 Sugestões
 
-Desenvolvido por **Jerfeson Silva Santos** — projeto didático em Python para praticar lógica de programação, eventos e colisões com Pygame.
+* Adicione sons, efeitos visuais e placares para melhorar a experiência dos jogos.
+* Experimente alterar as velocidades e cores para criar variações.
+
+---
+
+## 📜 Licença
+
+Este projeto é de uso livre para fins de estudo e aprendizado.
+Sinta-se à vontade para clonar, modificar e aprimorar!
+
+---
+
+👨‍💻 **Autor:** [jerfzz](https://github.com/jerfzz)
